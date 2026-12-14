@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Firose Banu — MSc Computer Science student, aspiring government officer and IT professional.">
+<title>Firose Banu | Personal Portfolio</title>
+<style>
+:root{--lav:#8b70bd;--lav-dark:#654b98;--lav-light:#f1ebfa;--ink:#29243a;--muted:#716b7d;--white:#fff;--line:#e9e1f3;--shadow:0 18px 50px rgba(91,67,130,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fdfcff;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;font-size:1.2rem;color:var(--lav-dark);letter-spacing:-.04em}.brand span{color:#b69cdd}
+nav{display:flex;gap:23px;align-items:center;font-size:.9rem;color:#514b5d}nav a:hover{color:var(--lav-dark)}.menu{display:none;border:0;background:var(--lav-light);padding:9px 12px;border-radius:10px;font-size:1.1rem}
+.hero{padding:86px 0 76px;background:radial-gradient(circle at 82% 22%,#eee5fa 0,transparent 28%),linear-gradient(135deg,#fff 0%,#fbf8ff 58%,#f3edfb 100%);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:50px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:99px;background:#eee7f8;color:var(--lav-dark);font-weight:700;font-size:.82rem}
+h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.06;letter-spacing:-.06em;margin:22px 0 16px}h1 span{color:var(--lav)}.lead{font-size:1.1rem;color:var(--muted);max-width:620px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:750;border:1px solid var(--lav);transition:.2s}.primary{background:var(--lav);color:#fff;box-shadow:0 9px 22px #8b70bd38}.primary:hover{background:var(--lav-dark);transform:translateY(-2px)}.secondary{color:var(--lav-dark);background:#fff}.secondary:hover{background:var(--lav-light)}
+.art-wrap{display:flex;justify-content:center;position:relative}.art{width:min(390px,100%);aspect-ratio:1/1;position:relative;border-radius:46% 54% 53% 47%/48% 43% 57% 52%;background:linear-gradient(145deg,#e9ddf8,#cbb8e8);display:grid;place-items:center;box-shadow:var(--shadow);overflow:hidden}.art:before,.art:after{content:"";position:absolute;border-radius:50%;background:#fff8;}.art:before{width:90px;height:90px;top:35px;right:38px}.art:after{width:55px;height:55px;bottom:48px;left:35px}
+.avatar{position:relative;width:220px;height:280px;z-index:1}.hair{position:absolute;width:154px;height:175px;left:33px;top:24px;background:#42364f;border-radius:48% 48% 35% 35%}.face{position:absolute;width:112px;height:140px;left:54px;top:47px;background:#dcae91;border-radius:48% 48% 45% 45%;z-index:2}.hairline{position:absolute;width:122px;height:70px;left:49px;top:29px;background:#42364f;border-radius:55% 55% 35% 35%;z-index:3;clip-path:polygon(0 0,100% 0,100% 55%,78% 75%,57% 53%,43% 78%,20% 60%,0 75%)}.eye{position:absolute;top:105px;width:7px;height:7px;border-radius:50%;background:#49394a;z-index:4}.eye.left{left:82px}.eye.right{left:132px}.smile{position:absolute;top:145px;left:100px;width:24px;height:11px;border-bottom:2px solid #9c5d63;border-radius:50%;z-index:4}.neck{position:absolute;top:168px;left:96px;width:36px;height:37px;background:#d29d82;z-index:1}.body{position:absolute;bottom:-18px;left:20px;width:180px;height:130px;background:#fff;border-radius:65px 65px 12px 12px;z-index:2}.collar{position:absolute;bottom:88px;left:91px;width:40px;height:44px;background:#b49bd5;clip-path:polygon(0 0,100% 0,50% 100%);z-index:3}
+.float-card{position:absolute;z-index:4;background:#fff;padding:12px 16px;border-radius:15px;box-shadow:var(--shadow);font-size:.85rem;font-weight:750;color:var(--lav-dark)}.float-card.one{left:-10px;bottom:52px}.float-card.two{right:-10px;top:60px}
+section{padding:78px 0}.section-head{margin-bottom:32px}.kicker{text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;color:var(--lav);font-weight:850}.section-head h2{font-size:clamp(2rem,4vw,2.7rem);letter-spacing:-.045em;margin:6px 0}.section-head p{color:var(--muted);max-width:680px;margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.panel,.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 8px 30px rgba(91,67,130,.045)}.panel p{color:var(--muted);margin:0 0 12px}.quick-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.fact{padding:14px;background:var(--lav-light);border-radius:13px}.fact strong{display:block;color:var(--lav-dark);font-size:.9rem}.fact span{font-size:.82rem;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card h3{margin:8px 0 4px}.card p{margin:0;color:var(--muted)}.icon{width:43px;height:43px;border-radius:13px;background:var(--lav-light);display:grid;place-items:center;color:var(--lav-dark);font-size:1.25rem}
+.timeline{border-left:2px solid #d9c9ee;margin-left:9px;padding-left:25px;display:grid;gap:22px}.timeline-item{position:relative}.timeline-item:before{content:"";position:absolute;left:-33px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--lav);border:4px solid #eee7f8}.timeline-item h3{margin:0}.timeline-item p{margin:4px 0;color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:11px}.skill{padding:10px 15px;background:#fff;border:1px solid var(--line);border-radius:99px;color:#55476b;font-weight:650}.skill small{color:#958aa3;font-weight:500}
+.highlight{background:linear-gradient(135deg,#f2ecfa,#fff);border:1px solid #e5d9f3;border-radius:24px;padding:30px;display:flex;gap:23px;align-items:center}.trophy{font-size:2.5rem;width:75px;height:75px;flex:none;display:grid;place-items:center;background:#fff;border-radius:20px}.highlight h3{margin:0 0 5px;font-size:1.35rem}.highlight p{margin:0;color:var(--muted)}
+.project{display:flex;gap:17px;align-items:flex-start}.project .icon{flex:none}.tag{display:inline-block;margin-top:12px;background:var(--lav-light);color:var(--lav-dark);padding:5px 10px;border-radius:99px;font-size:.78rem;font-weight:750}
+.career{background:#f7f3fc}.career-box{max-width:850px}.career-box p{font-size:1.08rem;color:#625b6d}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px}.contact-info p{color:var(--muted)}.contact-item{margin:18px 0}.contact-item strong{display:block;color:var(--lav-dark)}form{display:grid;gap:13px}label{font-size:.88rem;font-weight:700}input,textarea{width:100%;margin-top:6px;border:1px solid var(--line);border-radius:11px;padding:12px 13px;font:inherit;background:#fdfcff;color:var(--ink)}input:focus,textarea:focus{outline:2px solid #d6c5ec;border-color:var(--lav)}textarea{min-height:125px;resize:vertical}.form-note{font-size:.8rem;color:var(--muted)}
+footer{padding:25px 0;background:#29243a;color:#eee8f5;text-align:center;font-size:.88rem}footer span{color:#c7afe8}
+@media(max-width:800px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding-top:58px}.art-wrap{margin:15px 0 0}.art{max-width:330px}.cards{grid-template-columns:1fr}nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav.open nav{display:flex}.menu{display:block}}
+@media(max-width:480px){section{padding:58px 0}.hero-actions .btn{width:100%}.quick-facts{grid-template-columns:1fr}.highlight{align-items:flex-start;flex-direction:column}.float-card.one{left:0}.float-card.two{right:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav" id="nav">
+  <a class="brand" href="#home">FB<span>.</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="menu" aria-label="Toggle menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div>
+    <span class="eyebrow">✦ MSc Computer Science Student</span>
+    <h1>Hello, I'm<br><span>Firose Banu.</span></h1>
+    <p class="lead">A curious learner, an aspiring Government Officer, and a future IT professional. I believe in continuous learning, confidence, and creating opportunities through knowledge.</p>
+    <div class="hero-actions"><a class="btn primary" href="#about">Explore My Portfolio ↗</a><a class="btn secondary" href="#contact">Contact Me</a></div>
+  </div>
+  <div class="art-wrap" aria-label="Decorative illustrated profile avatar">
+    <div class="art"><div class="avatar"><div class="hair"></div><div class="face"></div><div class="hairline"></div><div class="eye left"></div><div class="eye right"></div><div class="smile"></div><div class="neck"></div><div class="body"></div><div class="collar"></div></div></div>
+    <div class="float-card one">✧ Learn · Grow · Achieve</div><div class="float-card two">Driven by ambition</div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="section-head"><span class="kicker">A little about me</span><h2>About Me</h2><p>Motivated by learning, guided by confidence, and focused on meaningful career growth.</p></div>
+  <div class="about-grid">
+    <div class="panel"><p>My name is <strong>Firose Banu</strong>, and I am currently pursuing a Master of Science (MSc) in Computer Science at Government Arts College. I completed my Bachelor of Science (BSc) in Computer Science at Government Women's College.</p><p>I am a quick learner with communication skills, self-confidence, and a willingness to take on new challenges. I enjoy improving my knowledge and developing both my technical and personal abilities.</p></div>
+    <div class="panel"><h3>At a glance</h3><div class="quick-facts">
+      <div class="fact"><strong>Current study</strong><span>MSc Computer Science</span></div><div class="fact"><strong>Undergraduate</strong><span>BSc Computer Science</span></div><div class="fact"><strong>Strength</strong><span>Quick learner</span></div><div class="fact"><strong>Career interests</strong><span>Public service & IT</span></div>
+    </div></div>
+  </div>
+</div></section>
+
+<section id="education" style="background:#faf7fe"><div class="wrap">
+  <div class="section-head"><span class="kicker">My learning journey</span><h2>Education</h2><p>My academic journey in Computer Science.</p></div>
+  <div class="panel"><div class="timeline">
+    <div class="timeline-item"><h3>Master of Science – Computer Science</h3><p>Government Arts College</p><span class="tag">Currently pursuing</span></div>
+    <div class="timeline-item"><h3>Bachelor of Science – Computer Science</h3><p>Government Women's College</p><span class="tag">Completed</span></div>
+  </div></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="section-head"><span class="kicker">What I bring</span><h2>Skills & Strengths</h2><p>A combination of personal strengths and developing technical knowledge.</p></div>
+  <div class="panel" style="margin-bottom:18px"><h3>Personal skills</h3><div class="skills"><span class="skill">Quick Learning</span><span class="skill">Communication</span><span class="skill">Self-Confidence</span><span class="skill">Adaptability</span><span class="skill">Problem-Solving</span><span class="skill">Time Management</span><span class="skill">Teamwork</span></div></div>
+  <div class="panel"><h3>Technical skills <small style="font-size:.8rem;color:#958aa3;font-weight:500">— update to match your current experience</small></h3><div class="skills"><span class="skill">Python</span><span class="skill">Java</span><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">SQL</span><span class="skill">Computer Fundamentals</span></div></div>
+</div></section>
+
+<section style="background:#faf7fe" id="achievements"><div class="wrap">
+  <div class="section-head"><span class="kicker">A proud milestone</span><h2>Achievement</h2></div>
+  <div class="highlight"><div class="trophy">🏆</div><div><h3>State Topper – 2019</h3><p>I am proud to have achieved State Topper recognition in 2019. This milestone reflects my dedication, hard work, determination, and commitment to academic excellence.</p></div></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="section-head"><span class="kicker">Learning by doing</span><h2>Academic Project</h2><p>A practical project developed as part of my Computer Science learning journey.</p></div>
+  <div class="card project"><div class="icon">🌱</div><div><h3>Crop Yield Prediction Using Machine Learning</h3><p>An academic project focused on using machine learning to estimate crop yield from agricultural and environmental information. The project explores data preparation, model training, prediction, and an interactive Streamlit application.</p><span class="tag">Python · Machine Learning · Streamlit</span></div></div>
+</div></section>
+
+<section class="career"><div class="wrap career-box">
+  <div class="section-head"><span class="kicker">Where I'm headed</span><h2>Career Objective</h2></div>
+  <p>My primary ambition is to become a Government Officer and contribute positively to society. Alongside this goal, I aspire to build a rewarding career in the IT industry by joining a reputed organization where I can continue learning, take on responsibilities, and apply my knowledge and skills.</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="section-head"><span class="kicker">Let's connect</span><h2>Contact Me</h2><p>Have an opportunity, project idea, or professional enquiry? Feel free to get in touch.</p></div>
+  <div class="contact-grid">
+    <div class="panel contact-info"><h3>Get in touch</h3><p>I'd be happy to connect about learning, academic projects, and career opportunities.</p><div class="contact-item"><strong>Email</strong><span>Add your professional email here</span></div><div class="contact-item"><strong>LinkedIn</strong><span>Add your LinkedIn profile URL</span></div><div class="contact-item"><strong>GitHub</strong><span>Add your GitHub profile URL</span></div></div>
+    <div class="panel"><form id="contactForm">
+      <label>Your name<input id="visitorName" required placeholder="Enter your name"></label>
+      <label>Your email<input id="visitorEmail" type="email" required placeholder="Enter your email"></label>
+      <label>Message<textarea id="visitorMessage" required placeholder="Write your message..."></textarea></label>
+      <button class="btn primary" type="submit">Prepare Email ↗</button>
+      <p class="form-note">This opens your email app with the message prepared. Add your email address in the code before publishing.</p>
+    </form></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Designed with passion by <span>Firose Banu</span> · © <span id="year"></span> All rights reserved.</div></footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+document.getElementById('contactForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const recipient='YOUR_EMAIL@example.com';
+  if(recipient==='YOUR_EMAIL@example.com'){alert('Please add your email address in the contact form script before using this feature.');return;}
+  const subject=encodeURIComponent('Portfolio enquiry from '+document.getElementById('visitorName').value);
+  const body=encodeURIComponent('From: '+document.getElementById('visitorName').value+'\nEmail: '+document.getElementById('visitorEmail').value+'\n\n'+document.getElementById('visitorMessage').value);
+  window.location.href='mailto:'+recipient+'?subject='+subject+'&body='+body;
+});
+</script>
+</body></html>
